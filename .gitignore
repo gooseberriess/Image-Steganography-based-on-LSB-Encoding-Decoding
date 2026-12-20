@@ -1,0 +1,10 @@
+*
+!.gitignore
+!/CMakeLists.txt
+!/README.md
+!/sources/
+!/sources/**/
+!/sources/**/*.c
+!/headers/
+!/headers/**/
+!/headers/**/*.h
